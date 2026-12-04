@@ -18,7 +18,7 @@ export const WHATSAPP_POOL = [
   // 02/11: saiu 11 99757-1221 (pedido Callegari)
   // 31/10: saiu 11 97202-1019 (pedido Callegari)
   // 21/10 ~20h: 11 99568-1013 (Ellen) BANIDO de novo (Meta BANNED, FJ 'Banido Ellen 2'); saiu da roleta ate vir numero novo.
-  { numero: '5511915933507', peso: 1 }, // pedido 22/10: entra 11 91593-3507 no lugar do 11 99568-1013 (banido)
+  // 04/12: saiu 11 91593-3507 (pedido automático, número banido)
   // Fora da campanha: 0895 ("Canal Rede Social", so organico) e qualquer Z-API.
   // A API do FJ nao denuncia banimento: so teste de envio real prova que o
   // numero esta vivo. Historico completo de trocas no repo landing-amaral-ig.
@@ -72,7 +72,7 @@ export const MENSAGEM_INICIAL = `${ORIGENS.site.tag} - ${ASSUNTO}`;
 
 // v4: pool trocado em 2026-09-03. Bump obrigatorio: quem ja tinha o 1120
 // salvo ficaria preso a um numero fora do pool ate limpar o navegador.
-const CHAVE_STICKY = 'ab_ig_wpp_v34';
+const CHAVE_STICKY = 'ab_ig_wpp_v35';
 
 export function escolherNumero() {
   try {
