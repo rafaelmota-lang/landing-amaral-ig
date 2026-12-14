@@ -24,7 +24,7 @@ export const WHATSAPP_POOL = [
   // numero esta vivo. Historico completo de trocas no repo landing-amaral-ig.
   // 23/11: saiu 11 92647-0895 (pedido automático, número banido)
   // 22/11: saiu 11 99568-1013 (pedido automático, número banido)
-  { numero: '5511997571221', peso: 1 }, // 03/11: entrou 11 99757-1221 (acrescentado) (pedido Rafael (volta do 1221))
+  // 14/12: saiu 11 99757-1221 (pedido automático, número banido)
   // 22/11: saiu 11 99935-1012 (pedido automático, número banido)
   { numero: '5511930653905', peso: 1 }, // 22/11: entrou 11 93065-3905 (acrescentado) (pedido Callegari)
   { numero: '5511912611616', peso: 1 }, // 22/11: entrou 11 91261-1616 (acrescentado) (pedido Callegari)
@@ -73,7 +73,7 @@ export const MENSAGEM_INICIAL = `${ORIGENS.site.tag} - ${ASSUNTO}`;
 
 // v4: pool trocado em 2026-09-03. Bump obrigatorio: quem ja tinha o 1120
 // salvo ficaria preso a um numero fora do pool ate limpar o navegador.
-const CHAVE_STICKY = 'ab_ig_wpp_v37';
+const CHAVE_STICKY = 'ab_ig_wpp_v38';
 
 export function escolherNumero() {
   try {
