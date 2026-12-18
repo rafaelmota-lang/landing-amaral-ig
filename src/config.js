@@ -30,7 +30,7 @@ export const WHATSAPP_POOL = [
   // 14/12: saiu 11 91261-1616 (pedido automático, número banido)
   // 23/11: saiu 11 92647-0895 (pedido automático, número banido)
   // 04/12: saiu 11 99935-1012 (pedido automático, número banido)
-  { numero: '5511972081104', peso: 1 }, // 04/12: entrou 11 97208-1104 (acrescentado) (pedido Callegari)
+  // 18/12: saiu 11 97208-1104 (pedido Callegari)
   { numero: '5511926470895', peso: 1 }, // 14/12: entrou 11 92647-0895 (acrescentado) (pedido Callegari)
   { numero: '5511912611616', peso: 1 }, // 14/12: entrou 11 91261-1616 (acrescentado) (pedido Callegari)
 ];
@@ -75,7 +75,7 @@ export const MENSAGEM_INICIAL = `${ORIGENS.site.tag} - ${ASSUNTO}`;
 
 // v4: pool trocado em 2026-09-03. Bump obrigatorio: quem ja tinha o 1120
 // salvo ficaria preso a um numero fora do pool ate limpar o navegador.
-const CHAVE_STICKY = 'ab_ig_wpp_v41';
+const CHAVE_STICKY = 'ab_ig_wpp_v42';
 
 export function escolherNumero() {
   try {
